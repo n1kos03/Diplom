@@ -153,27 +153,27 @@
 ### Business Processes
 #### Создание курса.
 
-![[CourseCreationProcess.png]]
+![CourseCreationProcess](img/CourseCreationProcess.png)
 #### Поиск курсов.
 
-![[SearchCoursesProcess.png]]
+![SearchCoursesProcess](img/SearchCoursesProcess.png)
 #### Подписка и отписка от курсов
 
-![[SubscribeUnsubscribeProsecc.png]]
+![SubscribeUnsubscribeProsecc](img/SubscribeUnsubscribeProsecc.png)
 #### Оставить отзыв на курс
 
-![[ReviewCourseProcess.png]]
+![ReviewCourseProcess](img/ReviewCourseProcess.png)
 ### Use Case Diagram
 
-![[UseCaseDiagram.png]]
+![UseCaseDiagram](img/UseCaseDiagram.png)
 
 ### Sequense Diagram
 #### Create a course
 
-![[CreateCourceSequence.png]]
+![CreateCourceSequence](img/CreateCourceSequence.png)
 #### View a course
 
-![[ViewCoureseSequence.png]]
+![ViewCoureseSequence](img/ViewCoureseSequence.png)
 #### Review content of course
 
-![[ReviewContentSequence.png]]
+![ReviewContentSequence](img/ReviewContentSequence.png)
